@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Free Fire Game Panel</title>
+    <style>
+        body {
+            background-color: #b0e0f0;
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+        button {
+            background-color: #007bff;
+            border: none;
+            color: white;
+            padding: 15px 32px;
+            text-align: center;
+            text-decoration: none;
+            display: inline-block;
+            font-size: 16px;
+            margin: 4px 2px;
+            cursor: pointer;
+            border-radius: 4px;
+            transition: background-color 0.3s;
+        }
+        button.active {
+            background-color: red;
+        }
+        button:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+    <h1>Free Fire Game Panel</h1>
+    <button onclick="toggleFunction('teletransportarse')">Teletransportarse</button>
+    <button onclick="toggleFunction('autoApuntado')">Auto Apuntado</button>
+    <button onclick="toggleFunction('todoRojaLaCabeza')">Todo Roja La Cabeza</button>
+    <button onclick="toggleFunction('todoRoja')">Todo Roja</button>
+    <button onclick="toggleFunction('volar')">Volar</button>
+
+    <script>
+        function toggleFunction(func) {
+            let button = event.target;
+            button.classList.toggle('active');
+            if (button.classList.contains('active')) {
+                alert(func + ' activated!');
+            } else {
+                alert(func + ' deactivated!');
+            }
+        }
+    </script>
+</body>
+</html>
